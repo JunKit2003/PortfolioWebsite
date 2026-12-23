@@ -102,7 +102,7 @@ export const skillGroups: SkillGroup[] = [
     title: "AI & Developer Tools",
     description: "Day-to-day tooling and AI-assisted workflows.",
     icon: BrainCircuit,
-    skills: ["Claude", "Codex", "Devin", "AI CLI tools", "Ubuntu / WSL"],
+    skills: ["Claude", "Codex", "Devin", "AI CLI tools", "Ubuntu / WSL", "Omniroute", "Opencode", "Cursor", "SessionStart hook"],
   },
   {
     title: "Observability",
